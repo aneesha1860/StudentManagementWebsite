@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Student Management Website</title>
+    <link rel="stylesheet" href="student.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oleo+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="title-container">
+        <div class="top-bar">
+            Comprehensive student management system
+        </div>
+
+        <div class="nav-bar">
+            <div class="logo">
+                <img src="student_images/logo.jpg" alt="Logo">
+                <p class="logo-name">Edu manage</p>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="home.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="course.html">Course</a>
+                <a href="sessions.html">Sessions</a>
+                <a href="events.html">Events</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="aboutus.html" class="navactive">About Us</a>
+            </nav>
+
+            <div class="user-details">
+                <div class="icon-menu">
+                    <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                    <div class="dropdown1" id="dropdownMenu1">
+                        <button class="close-btn1">&times;</button>
+                        <h3>Attendance Alert:</h3>
+                        <p>"Your attendance has fallen below 75%. Please attend upcoming classes regularly."</p>
+                        <h3>Event Notification:</h3>
+                        <p>"Cultural Fest 2025 regsitrations are now open! Join before Nov 10th."</p>
+                    </div>
+                </div>
+
+                <a href="contactus.html" class="icon1"><i class="fa-solid fa-headset"></i></a>
+
+                <div class="profile-menu">
+                    <div class="user-image">
+                        <img src="student_images/user.jpg" alt="user" class="user-profile" onclick="toggleMenu()">
+                        <p>Ravi</p>
+                        <i class="fa-solid fa-caret-down"></i>
+                    </div>
+
+                    <div class="dropdown" id="profileDropdown">
+                        <h3>My Profile</h3>
+                        <a href="personal-information.html"><i class="fa-solid fa-image-portrait"></i>Accounts</a>
+                        <a href="home.html"><i class="fa-solid fa-house"></i>Home</a>
+                        <a href="dashboard.html"><i class="fa-solid fa-image-portrait"></i>Dashboard</a>
+                        <a href="viewallevents.html"><i class="fa-solid fa-calendar-day"></i>Events</a>
+                        <a href="finance.html"><i class="fa-solid fa-chart-column"></i>Finance</a>
+                        <a href="logout.html" class="logout-btn">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="about-title">About Us</h2>
+        <section class="about-container">
+            <div class="slider">
+                <img src="student_images/about-page.png" alt="" class="active">
+                <img src="student_images/login-image.jpg" alt="">
+            </div>
+
+            <div class="about-section">
+                <p>At EduTrack, we believe in simplifying education through smart technology. Our goal is to empower schools, colleges, and training institutes with a single platform that makes managing students, teachers, and academic data effortless.</p>
+                <h3>Our Mission :</h3>
+                <p>To empower institutions with intelligent digital tools that enhance productivity, transparency, and collaboration across the entire education system.</p>
+                <h3>Our Vision :</h3>
+                <p>To become the most trusted student management solution that connects educators, learners, and parents seamlessly through technology.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container1">
+            <div class="logo" style="top: 30px;">
+                <img src="student_images/logo.jpg" alt="Logo">
+                <p class="logo-name">Edu manage</p>
+            </div>
+
+            <div class="footer-section2">
+                <h3>EduManage</h3>
+                <p>Modern student management system for <br>educational institutions.</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Home</h2>
+                <ul>
+                    <li>Dashboard</li>
+                    <li>Contact</li>
+                    <li>About us</li>
+                    <li>Event</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Support</h2>
+                <ul>
+                    <li>Help Center</li>
+                    <li>FAQ</li>
+                    <li>Status</li>
+                </ul>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+        <div class="copyrights">&copy;2025 EduManage. All rights reserved.</div>
+    </footer>
+
+    <script>
+        const box1 = document.getElementById("box1");
+        const box2 = document.getElementById("box2");
+
+        box1.addEventListener("click", () => {
+            box1.classList.add("hidden");
+            box2.classList.remove("hidden");
+            box2.querySelector("input").focus();
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!e.target.closest(".search-container")) {
+            box2.classList.add("hidden");
+            box1.classList.remove("hidden");
+            }
+        });
+    </script>
+
+    <script>
+        function toggleMenu1() {
+            const menu = document.getElementById('dropdownMenu1');
+            menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+        }
+
+        window.addEventListener('click', function(e) {
+            if (!e.target.closest('.icon-menu')) {
+                document.getElementById('dropdownMenu1').style.display = 'none';
+            }
+        });
+
+        const profileMenu = document.querySelector('.profile-menu');
+        const dropdown = document.querySelector('.dropdown');
+
+        profileMenu.addEventListener('click', (e) => {
+            e.stopPropagation();      
+            dropdown.classList.toggle('show');
+        });
+
+        document.addEventListener('click', () => {
+            dropdown.classList.remove('show');
+        });
+
+        let images = document.querySelectorAll(".slider img");
+        let index = 0;
+
+        setInterval(()=>{
+            images[index].classList.remove("active");
+
+            index = (index + 1) % images.length;
+
+            images[index].classList.add("active");
+        },1000); 
+
+    </script>
+
+</body>
+</html>

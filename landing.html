@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Student Management Website</title>
+    <link rel="stylesheet" href="student.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oleo+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="title-container">
+        <div class="top-bar">
+            Comprehensive student management system
+        </div>
+
+        <div class="nav-bar">
+            <div class="logo">
+                <img src="student_images/logo.jpg" alt="Logo">
+                <p class="logo-name">Edu manage</p>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="">Home</a>
+                <a href="">Dashboard</a>
+                <a href="">Course</a>
+                <a href="">Sessions</a>
+                <a href="">Events</a>
+                <a href="">Contact Us</a>
+                <a href="">About Us</a>
+            </nav>
+
+            <button class="register-btn">Register Free</button>
+        </div>
+
+        <section class="register-section">
+            <div class="bg-image bg1"></div>
+            <div class="bg-image bg2"></div>
+            <div class="register-modal">
+                <div class="form-content">
+                    <button class="close-btn">&times;</button>
+                    <h2 id="modalTitle">Register Free !</h2>
+                    <form id="loginForm">
+                        <input type="email" placeholder="Enter your e-mail" required />
+                        <input type="password" placeholder="Password" required />
+                        <div style="display:flex; align-items:center; margin-bottom: 1rem; margin-top: 2rem;">
+                            <button type="submit" class="login-btn">Login</button>
+                            <span class="password-reset">Forget your password?</span>
+                        </div>
+                    </form>
+
+                    <div class="sign-up-section">Sign Up Using</div>
+                    <div class="social-icons1" style="border: 1px solid #0047FF; border-radius: 12px;">
+                        <a href="#"><i class="fa-brands fa-google"></i></a>
+                        <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+                    </div>
+
+                    <div class="create-account">
+                        Don't have an account? <a href="#" class="create-new-account">Create New Account</a>
+                    </div> 
+                </div>
+
+                <div class="login-success" style="display: none; text-align:center;">
+                    <img src="student_images/login.png" alt="Login Successful" class="login-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="signup-section">
+            <div class="bg-image bg1"></div>
+            <div class="bg-image bg2"></div>
+            <div class="register-modal">
+                <div class="form-content">
+                    <button class="close-btn">&times;</button>
+                    <h2 id="modalTitle">Sign Up</h2>
+                    <form id="signupForm">
+                        <input type="text" placeholder="Full Name" required/>
+                        <input type="email" placeholder="Email" required />
+                        <input type="password" placeholder="Password" required />
+                        <div style="display:flex; align-items:center; margin-bottom: 1rem;">
+                            <button type="submit" class="login-btn" style="width: 200px;;">Sign Up</button>
+                        </div>
+                    </form>
+
+                    <div class="create-account" style="text-align: center;">
+                        Already have an account? <a href="">Log in</a>
+                    </div> 
+                </div>
+
+                <div class="login-success" style="display: none; text-align:center;">
+                    <img src="student_images/signup.png" alt="Signup Successful" class="login-img">
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="content-section1">
+            <div class="content1">
+                The #1 Platform for Modern Schools
+            </div>
+
+            <div class="search-container">
+                <div class="search-box" id="box1">
+                    <a href="" class="icon"><i class="fa fa-search"></i></a>
+                    <input type="text" placeholder="Search Information">
+                </div>
+
+                <div class="search-box active hidden" id="box2">
+                    <input type="text" value="Events Information">
+                    <a href="events.html" class="icon"><i class="fa fa-search"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-section">
+            <div class="content2">
+                <h2>Streamline Your School Management</h2>
+                <p>EduFlow provides an all-in-one solution to manage student data, track academic progress, and enhance communication between teachers, students, and parents.</p>
+                <div class="buttons">
+                    <a href="dashboard.html" class="dashboard-btn">Go to Dashboard Now</a>
+                    <a href="contactus.html" class="enquiry">
+                        <p>Enquiry</p>
+                        <span>→</span>
+                    </a>
+                </div>
+            </div>
+
+            <img id="slider" src="student_images/hero-image1.png" alt="Image 1">
+        </section>
+
+        <section class="feature-section">
+            <h2>Powerful Features</h2>
+            <p>Everything you need to manage your institution effectively</p>
+            <div class="feature-container">
+                <div class="feature-card">
+                    <img src="student_images/feature1.png" alt="">
+                    <h3>Student Management</h3>
+                    <p>Easily manage student profiles, enrollment, and personal information in one centralized system.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="student_images/feature2.png" alt="">
+                    <h3>Course Administration</h3>
+                    <p>Create and manage courses, assign instructors, and track curriculum progress effortlessly.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="student_images/feature3.png" alt="">
+                    <h3>Performance Analytics</h3>
+                    <p>Track student performance with detailed analytics and comprehensive reporting tools.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="student_images/feature4.png" alt="">
+                    <h3>Attendance Tracking</h3>
+                    <p>Monitor student attendance with real-time tracking and automated notifications.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="student_images/feature5.png" alt="">
+                    <h3>Secure & Reliable</h3>
+                    <p>Enterprise-grade security ensures your data is always protected and accessible.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="student_images/feature6.png" alt="">
+                    <h3>Grade Management</h3>
+                    <p>Streamline grading processes with automated calculations and easy grade distribution.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-container">
+            <div class="card">
+                <div class="icon1">
+                    <img src="student_images/feature2.png">
+                    <div class="status-badge badge-new">+2 new</div>
+                </div>
+                <div class="card-content" style="margin-top: 20px;">
+                    <div class="number">6</div>
+                    <div class="current-label">Current</div>
+                    <div class="title">Courses in Progress</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icon1">
+                    <img src="student_images/feature8.png">
+                    <div class="status-badge badge-total">Total</div>
+                </div>
+                <div class="card-content" style="margin-top: 20px;">
+                    <div class="number">85%</div>
+                    <div class="current-label">Current</div>
+                    <div class="title">Attendance Rate</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icon1">
+                    <img src="student_images/feature7.png">
+                    <div class="status-badge badge-positive">+0.2</div>
+                </div>
+                <div class="card-content" style="margin-top: 20px;">
+                    <div class="number">3.8</div>
+                    <div class="current-label">Current</div>
+                    <div class="title">CGPA</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icon1 checkimg">
+                    <img src="student_images/check.png">
+                    <div class="status-badge badge-pending">2 Pending</div>
+                </div>
+                <div class="card-content">
+                    <div class="number">12</div>
+                    <div class="current-label">Current</div>
+                    <div class="title">Completed Tasks</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard">
+            <div>
+                <div class="course-card">
+                    <img src="student_images/course-card1.png" alt="">
+                    <div>
+                        <div class="course-title">Advanced Algorithms</div>
+                        <div class="course-meta">Prof. Sarah Jenkins · Mon, Wed 10:00 AM</div>
+                        <div class="progress">
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="progress-text">75%</div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="student_images/course-card2.png" alt="">
+                    <div>
+                        <div class="course-title">Database Systems</div>
+                        <div class="course-meta">Prof. Michael Chen · Tue, Thu 02:00 PM</div>
+                        <div class="progress">
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="progress-text">75%</div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="student_images/course-card3.png" alt="">
+                    <div>
+                        <div class="course-title">User Interface Design</div>
+                        <div class="course-meta">Prof. Emily Ross · Fri 09:00 AM</div>
+                        <div class="progress">
+                        <div class="progress-bar"></div>
+                        </div>
+                        <div class="progress-text">75%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="schedule">
+                <h2>Today's Schedule</h2>
+
+                <div class="event">
+                    <div class="event-time">09:00 AM - 10:30 AM</div>
+                    <div class="event-title">UI Design Workshop</div>
+                    <div class="event-location"><i class="fa-solid fa-location-dot"></i>Room 302, Design Wing</div>
+                </div>
+
+                <div class="event">
+                    <div class="event-time" style="color:#0047FF">09:00 AM - 10:30 AM</div>
+                    <div class="event-title">Database Lab</div>
+                    <div class="event-location"><i class="fa-solid fa-location-dot"></i>Computer Lab 4</div>
+                </div>
+
+                <div class="event">
+                    <div class="event-time" style="color:#9ca3af">02:00 PM - 03:30 PM</div>
+                    <div class="event-title">Lunch Break</div>
+                    <div class="event-location"><i class="fa-solid fa-mug-saucer"></i>Cafeteria</div>
+                </div>
+            </div>
+
+            <div class="assignments">
+                <div class="assign-img">
+                    <h2>Assignments Due</h2>
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+
+                <div class="assignment">
+                    <span class="badge high">High</span>
+                    <div class="assignment-title">Algorithm Analysis Report</div>
+                    <div class="assignment-meta">Due in 2 days</div>
+                </div>
+
+                <button class="submit-btn">Submit now</button>
+
+                <div class="assignment">
+                    <span class="badge medium">Medium</span>
+                    <div class="assignment-title">UX Case Study</div>
+                    <div class="assignment-meta">Due in 2 days</div>
+                </div>
+            </div>
+        </div>
+
+        <section class="academic-section">
+            <h2>Academic Performance</h2>
+            <p>Your average grades over the last semester</p>
+        </section>
+
+        <section class="content-section2">
+            <div class="content3">
+                <p>10K+</p>
+                <p>Active Students</p>
+            </div>
+
+            <div class="content3">
+                <p>500+</p>
+                <p>Institutions</p>
+            </div>
+
+            <div class="content3">
+                <p>98%</p>
+                <p>Satisfaction Rate</p>
+            </div>
+
+            <div class="content3">
+                <p>24/7</p>
+                <p>Support</p>
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>What Our Users Say</h2>
+            <p>Trusted by educational institutions worldwide</p>
+           <section class="testimonials">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <img src="student_images/review1.jpg" alt="User">
+                    <p class="quote">
+                    "EduManage has transformed how we handle student data. It's intuitive,
+                    powerful, and saves us countless hours every week."
+                    </p>
+                    <h3>Dr. Sarah Johnson</h3>
+                    <span>Dean, Springfield University</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <img src="student_images/review2.jpg" alt="User">
+                    <p class="quote">
+                    "The attendance tracking and grade management features are game-changers.
+                    Highly recommend for any educational institution."
+                    </p>
+                    <h3>Dr. Matt Henry</h3>
+                    <span>Principal, Riverside Academy</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <img src="student_images/review3.jpg" alt="User">
+                    <p class="quote">
+                    "Outstanding support and constant improvements. EduManage grows with our
+                    needs and adapts to our workflow perfectly."
+                    </p>
+                    <h3>Dr. James Anderson</h3>
+                    <span>Administrator, Central College</span>
+                </div>
+            </section>
+        </section>
+
+        <section class="content-section3">
+            <h3>Ready to Transform Your Institution?</h3>
+            <p>Join thousands of institutions already using EduManage to streamline their operations.</p>
+            <a href="" class="start-btn">Get Started</a>
+        </section>
+
+        <h2 class="faq-title">FAQ</h2>
+        <section class="faq-question">
+            <details>
+                <summary>Q1. What is EduTrack?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>EduTrack is an all-in-one student management system designed to help schools, colleges, and training centers manage student records, attendance, courses, and communication efficiently.</p>
+            </details>
+
+            <details>
+                <summary>Q2. Who can use EduTrack?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>EduTrack is ideal for administrators, teachers, students, and parents. Each user has a customized dashboard for their specific needs.</p>
+            </details>
+
+            <details>
+                <summary>Q3. Is EduTrack cloud-based?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Yes, EduTrack is a fully cloud-based platform, allowing you to access data anytime, anywhere, securely.</p>
+            </details>
+
+            <details>
+                <summary>Q4. Can I track attendance and grades online?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Yes, you can record attendance, upload marks, and generate report cards directly from the dashboard.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container1">
+            <div class="logo" style="top: 30px;">
+                <img src="student_images/logo.jpg" alt="Logo">
+                <p class="logo-name">Edu manage</p>
+            </div>
+
+            <div class="footer-section2">
+                <h3>EduManage</h3>
+                <p>Modern student management system for <br>educational institutions.</p>
+            </div>
+
+            <div class="footer-section">
+                <h2>Home</h2>
+                <ul>
+                    <li>Dashboard</li>
+                    <li>Contact</li>
+                    <li>About us</li>
+                    <li>Event</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Support</h2>
+                <ul>
+                    <li>Help Center</li>
+                    <li>FAQ</li>
+                    <li>Status</li>
+                </ul>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+        <div class="copyrights">&copy;2025 EduManage. All rights reserved.</div>
+    </footer>
+
+    <script>
+        const box1 = document.getElementById("box1");
+        const box2 = document.getElementById("box2");
+
+        box1.addEventListener("click", () => {
+            box1.classList.add("hidden");
+            box2.classList.remove("hidden");
+            box2.querySelector("input").focus();
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!e.target.closest(".search-container")) {
+            box2.classList.add("hidden");
+            box1.classList.remove("hidden");
+            }
+        });
+ 
+        const images = [
+            "student_images/hero-image1.png",
+            "student_images/hero-image2.png"
+        ];
+
+        let index = 0;
+        const slider = document.getElementById("slider");
+
+        setInterval(() => {
+            index = (index + 1) % images.length;
+            slider.src = images[index];
+        }, 2000); 
+
+
+        const details = document.querySelectorAll("details");
+
+        details.forEach(item => {
+            const icon = item.querySelector("i");
+
+            item.addEventListener("toggle", () => {
+                if (item.open) {
+                    icon.classList.remove("fa-angle-down");
+                    icon.classList.add("fa-angle-up");
+                } else {
+                    icon.classList.remove("fa-angle-up");
+                    icon.classList.add("fa-angle-down");
+                }
+            });
+        });
+    </script>
+
+    <script>
+        const registerBtn = document.querySelector('.register-btn');
+        const registerSection = document.querySelector('.register-section');
+        const signupSection = document.querySelector('.signup-section');
+
+        const loginForm = document.getElementById('loginForm');
+        const signupForm = document.getElementById('signupForm');
+
+        const createAccountBtn = document.querySelector('.create-new-account');
+
+        registerBtn.addEventListener('click', () => {
+            registerSection.style.display = 'flex';
+            registerSection.classList.remove('slide-out');
+            registerSection.classList.add('slide-in');
+        });
+
+        createAccountBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            registerSection.classList.remove('slide-in');
+            registerSection.classList.add('slide-out');
+
+            setTimeout(() => {
+                registerSection.style.display = 'none';
+                signupSection.style.display = 'flex';
+                signupSection.classList.add('slide-in-right');
+            }, 500);
+        });
+
+        loginForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const modal = loginForm.closest('.register-modal');
+            const formContent = modal.querySelector('.form-content');
+            const successBox = modal.querySelector('.login-success');
+
+            formContent.style.display = 'none';
+            successBox.style.display = 'block';  
+            successBox.classList.add('show');     
+
+            setTimeout(() => {
+                window.location.href = "home.html";
+            }, 1200);
+        });
+
+
+        signupForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const modal = signupForm.closest('.register-modal');
+            const formContent = modal.querySelector('.form-content');
+            const successBox = modal.querySelector('.login-success');
+
+            formContent.style.display = 'none';
+            successBox.style.display = 'block';
+            successBox.classList.add('show');
+
+            setTimeout(() => {
+                window.location.href = "home.html";
+            }, 1200);
+        });
+
+        document.querySelectorAll('.close-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                registerSection.style.display = 'none';
+                signupSection.style.display = 'none';
+            });
+        });
+
+        const bg1 = document.querySelector('.bg1');
+        const bg2 = document.querySelector('.bg2');
+
+        setInterval(() => {
+            if (bg1.style.opacity == 1) {
+                bg1.style.opacity = 0;
+                bg2.style.opacity = 1;
+            } else {
+                bg1.style.opacity = 1;
+                bg2.style.opacity = 0;
+            }
+        }, 2000);
+
+    </script>
+
+
+</body>
+</html>
